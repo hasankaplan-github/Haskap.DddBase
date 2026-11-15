@@ -29,7 +29,8 @@ public class EmailService : UseCaseService, IEmailService
 
             try
             {
-                await client.SendAsync(emailMessage, cancellationToken);
+                var smtpSendRequest = new SmtpSendRequest(emailMessage);
+                await client.SendAsync(smtpSendRequest, cancellationToken);
             }
             catch (Exception)
             {
@@ -46,7 +47,8 @@ public class EmailService : UseCaseService, IEmailService
         using var client = new SmtpClient();
         await client.ConnectAsync(smtpClientSettings.Host, smtpClientSettings.Port, smtpClientSettings.UseSsl, cancellationToken);
         await client.AuthenticateAsync(emailAccountToAuthenticate.Username, emailAccountToAuthenticate.Password, cancellationToken);
-        await client.SendAsync(emailMessage, cancellationToken);
+        var smtpSendRequest = new SmtpSendRequest(emailMessage);
+        await client.SendAsync(smtpSendRequest, cancellationToken);
         await client.DisconnectAsync(true, cancellationToken);
     }
 
