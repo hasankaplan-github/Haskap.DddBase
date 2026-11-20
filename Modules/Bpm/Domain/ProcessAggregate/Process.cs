@@ -101,11 +101,10 @@ public class Process : AggregateRoot, IHasMultiTenant
 
         if (requestId is not null)
         {
-            var request = _requests
+            currentState = _requests
                 .Where(x => x.Id == requestId)
+                .Select(x => x.CurrentState)
                 .First();
-
-            currentState = request.CurrentState;
         }
 
         var path = _paths
