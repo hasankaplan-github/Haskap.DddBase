@@ -37,6 +37,7 @@ public static class DtoMappingExtensions
     {
         return new MoneyOutputDto
         {
+            Id = money.Id,
             Value = money.Value,
             Currency = money.Currency,
             StringRepresentation = money.ToString()
