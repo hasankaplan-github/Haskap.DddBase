@@ -1,4 +1,5 @@
-﻿using Haskap.DddBase.Application.Dtos.Common;
+﻿using Haskap.DddBase.Application.Dtos;
+using Haskap.DddBase.Application.Dtos.Common;
 using Haskap.DddBase.Domain.Common;
 
 namespace Haskap.DddBase.Application.Mappings;
@@ -29,6 +30,16 @@ public static class DtoMappingExtensions
         {
             Value = locale.Value,
             FlagIconCssClass = locale.FlagIconCssClass,
+        };
+    }
+
+    public static MoneyOutputDto ToMoneyOutputDto(this Money money)
+    {
+        return new MoneyOutputDto
+        {
+            Value = money.Value,
+            Currency = money.Currency,
+            StringRepresentation = money.ToString()
         };
     }
 }

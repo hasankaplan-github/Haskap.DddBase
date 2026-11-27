@@ -135,4 +135,7 @@
   <data name="ExceptionMessage:Shared:EmailAddressIsInvalidException" xml:space="preserve">
     <value>Invalid Email Address!</value>
   </data>
+  <data name="ExceptionMessage:Shared:MoneyCurrenciesAreMismatchException" xml:space="preserve">
+    <value>Currencies are mismatch!</value>
+  </data>
 </root>
