@@ -134,15 +134,15 @@ public class Money : ValueObject
         return new Money(-a.Value, a.Currency);
     }
 
-    public static Money operator --(Money a)
-    {
-        var val = a.Value - 1;
-        return new Money(val, a.Currency);
-    }
+    //public static Money operator --(Money a)
+    //{
+    //    var val = a.Value - 1;
+    //    return new Money(val, a.Currency);
+    //}
 
-    public static Money operator ++(Money a)
-    {
-        var val = a.Value + 1;
-        return new Money(val, a.Currency);
-    }
+    //public static Money operator ++(Money a)
+    //{
+    //    var val = a.Value + 1;
+    //    return new Money(val, a.Currency);
+    //}
 }
