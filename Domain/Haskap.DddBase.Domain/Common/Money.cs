@@ -7,7 +7,7 @@ namespace Haskap.DddBase.Domain.Common;
 //[AddAuditHistoryLog]
 public class Money : ValueObject
 {
-    public Guid Id { get; init; }
+    public Guid Id { get; set; }
     public decimal Value { get; private set; }
     public Currency Currency { get; private set; }
 
@@ -35,8 +35,6 @@ public class Money : ValueObject
     public override string ToString()
     {
         return Value.ToString("C", Currency.GetCultureInfo());
-
-        //return $"{Currency.GetSymbol()} {Value.ToString("#,##0.00")}";
     }
 
     public Money Convert(ICurrencyConverter currencyConverter, Currency toCurrency)
