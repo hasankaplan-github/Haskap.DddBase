@@ -17,7 +17,7 @@ public class CurrentUserIdProviderMiddleware
         HttpContext httpContext,
         ICurrentUserIdProvider currentUserIdProvider)
     {
-        if (Guid.TryParse(httpContext.User.FindFirstValue(ClaimTypes.NameIdentifier), out Guid currentUserId))
+        if (httpContext.User.TryFindUserId(out Guid currentUserId))
         {
             currentUserIdProvider.CurrentUserId = currentUserId;
         }
@@ -39,7 +39,7 @@ public class CurrentUserIdProviderMiddleware
             currentUserIdProvider.ImpersonatorTenantName = httpContext.User.FindFirstValue(ImpersonationConsts.ImpersonatorTenantNameClaimKey)!;
         }
 
-        if (Guid.TryParse(httpContext.User.FindFirstValue(AccountConsts.LoginIdClaimType), out Guid currentLoginId))
+        if (httpContext.User.TryFindLoginId(out Guid currentLoginId))
         {
             currentUserIdProvider.CurrentLoginId = currentLoginId;
         }
