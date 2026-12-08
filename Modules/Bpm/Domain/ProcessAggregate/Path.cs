@@ -4,7 +4,7 @@ using Haskap.DddBase.Domain;
 
 namespace Modules.Bpm.Domain.ProcessAggregate;
 
-public class Path : Entity
+public class Path : Entity, ISoftDeletable
 {
     public Guid ProcessId { get; private set; }
 
@@ -18,10 +18,11 @@ public class Path : Entity
     public Command Command { get; private set; }
 
     public string? ViewName { get; set; }
-
+    public bool IsDeleted { get; set; }
 
     private List<PathRole> _roles = new();
     public IReadOnlyList<PathRole> Roles => _roles.AsReadOnly();
+
 
     private Path()
     {
