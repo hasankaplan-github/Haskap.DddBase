@@ -76,6 +76,10 @@
     <Project Path="Modules/SpecialDayBase/Infra/Infra.csproj" Id="a7aed4e8-98dd-4379-aeaf-d5ea310f2116" />
     <Project Path="Modules/SpecialDayBase/Module/Module.csproj" Id="a63cc916-9803-4023-b21d-f54d20e7f983" />
   </Folder>
+  <Folder Name="/Modules/SpecificationCalculator/">
+    <Project Path="Modules/SpecificationCalculator/Application.Dtos/Application.Dtos.csproj" Id="74c6a631-8085-4498-b09d-19def447f770" />
+    <Project Path="Modules/SpecificationCalculator/Domain/Domain.csproj" Id="73f702bd-5ac7-41ac-a0a8-f1a0fa1a578d" />
+  </Folder>
   <Folder Name="/Modules/Tenants/">
     <Project Path="Modules/Tenants/Application.Contracts/Application.Contracts.csproj" />
     <Project Path="Modules/Tenants/Application.Dtos/Application.Dtos.csproj" />
