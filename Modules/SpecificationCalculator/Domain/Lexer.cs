@@ -17,13 +17,13 @@ public abstract class Lexer
         {
             Token token = inputToken.TokenType switch
             {
-                nameof(AndOperatorToken) => new AndOperatorToken(inputToken.TokenId, tokenOrder++) { Id = GuidGenerator.CreateSimpleGuid() },
-                nameof(OrOperatorToken) => new OrOperatorToken(inputToken.TokenId, tokenOrder++) { Id = GuidGenerator.CreateSimpleGuid() },
-                nameof(NotOperatorToken) => new NotOperatorToken(inputToken.TokenId, tokenOrder++) { Id = GuidGenerator.CreateSimpleGuid() },
-                nameof(LeftParenToken) => new LeftParenToken(inputToken.TokenId, tokenOrder++) { Id = GuidGenerator.CreateSimpleGuid() },
-                nameof(RightParenToken) => new RightParenToken(inputToken.TokenId, tokenOrder++) { Id = GuidGenerator.CreateSimpleGuid() },
-                nameof(TrueConditionToken) => new TrueConditionToken(inputToken.TokenId, inputToken.TokenValue!.Value, tokenOrder++) { Id = GuidGenerator.CreateSimpleGuid() },
-                nameof(FalseConditionToken) => new FalseConditionToken(inputToken.TokenId, inputToken.TokenValue!.Value, tokenOrder++) { Id = GuidGenerator.CreateSimpleGuid() },
+                nameof(AndOperatorToken) => new AndOperatorToken(tokenOrder++) { Id = GuidGenerator.CreateSimpleGuid() },
+                nameof(OrOperatorToken) => new OrOperatorToken(tokenOrder++) { Id = GuidGenerator.CreateSimpleGuid() },
+                nameof(NotOperatorToken) => new NotOperatorToken(tokenOrder++) { Id = GuidGenerator.CreateSimpleGuid() },
+                nameof(LeftParenToken) => new LeftParenToken(tokenOrder++) { Id = GuidGenerator.CreateSimpleGuid() },
+                nameof(RightParenToken) => new RightParenToken(tokenOrder++) { Id = GuidGenerator.CreateSimpleGuid() },
+                nameof(TrueConditionToken) => new TrueConditionToken(inputToken.TokenValue!.Value, tokenOrder++) { Id = GuidGenerator.CreateSimpleGuid() },
+                nameof(FalseConditionToken) => new FalseConditionToken(inputToken.TokenValue!.Value, tokenOrder++) { Id = GuidGenerator.CreateSimpleGuid() },
                 _ => HandleCustomTokens(inputToken, tokenOrder++)
             };
 
