@@ -138,4 +138,25 @@
   <data name="RequiresVerification" xml:space="preserve">
     <value>Requires Verification</value>
   </data>
+  <data name="SpecificationCalculator:Conditions" xml:space="preserve">
+    <value>Conditions</value>
+  </data>
+  <data name="SpecificationCalculator:Display" xml:space="preserve">
+    <value>Display</value>
+  </data>
+  <data name="SpecificationCalculator:Operators" xml:space="preserve">
+    <value>Operators</value>
+  </data>
+  <data name="SpecificationCalculator:Parentheses" xml:space="preserve">
+    <value>Parentheses</value>
+  </data>
+  <data name="SpecificationCalculator:SelectACondition" xml:space="preserve">
+    <value>Select A Condition</value>
+  </data>
+  <data name="SpecificationCalculator:SelectAParentheses" xml:space="preserve">
+    <value>Select A Parentheses</value>
+  </data>
+  <data name="SpecificationCalculator:SelectAnOperator" xml:space="preserve">
+    <value>Select An Operator</value>
+  </data>
 </root>

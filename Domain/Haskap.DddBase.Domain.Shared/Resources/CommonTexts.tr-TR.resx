@@ -138,4 +138,25 @@
   <data name="RequiresVerification" xml:space="preserve">
     <value>Doğrulama Gerektirir</value>
   </data>
+  <data name="SpecificationCalculator:Conditions" xml:space="preserve">
+    <value>Koşullar</value>
+  </data>
+  <data name="SpecificationCalculator:Display" xml:space="preserve">
+    <value>Gösterge</value>
+  </data>
+  <data name="SpecificationCalculator:Operators" xml:space="preserve">
+    <value>İşlemler</value>
+  </data>
+  <data name="SpecificationCalculator:Parentheses" xml:space="preserve">
+    <value>Parantezler</value>
+  </data>
+  <data name="SpecificationCalculator:SelectACondition" xml:space="preserve">
+    <value>Koşul Seç</value>
+  </data>
+  <data name="SpecificationCalculator:SelectAParentheses" xml:space="preserve">
+    <value>Parantez Seç</value>
+  </data>
+  <data name="SpecificationCalculator:SelectAnOperator" xml:space="preserve">
+    <value>İşlem Seç</value>
+  </data>
 </root>
